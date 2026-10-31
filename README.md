@@ -1,4 +1,4 @@
-# Pusher (pusher)
+# Pusher
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,78 +66,162 @@
 
 Pusher is a realtime communication platform owned by MessageBird/Bird. Its primary product Channels provides pub/sub messaging over WebSocket and HTTP; Beams provides device push notifications. Authentication uses an app key + secret per Pusher app. Channels and Beams are still actively sold; the older Chatkit product was sunset.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/pusher/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/pusher/refs/heads/main/apis.yml)
+**Areas:** Real-Time · WebSocket · Pub/Sub · Push Notifications · Messaging
 
-## Tags
+## Pusher on APIs.io
 
-- Realtime
-- WebSockets
-- Pub/Sub
-- Push Notifications
-- Messaging
+Everything profiled for Pusher is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pusher/](https://apis.io/providers/pusher/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (5)
 
-- **Created:** 2026-05-08
-- **Modified:** 2026-05-29
+- [Pusher Channels API](https://apis.io/apis/pusher/channels-api/) — Pub/sub channels over WebSocket (client) and HTTP (server publish). Public, private, and presence channels supported. WebSocket endpoint at…
+- [Pusher Beams API](https://apis.io/apis/pusher/beams-api/) — Server API for sending iOS, Android, and Web push notifications via FCM, APNs, and Web Push.
+- [Pusher Channels API](https://apis.io/apis/pusher/pusher-channels-api/) — The Channels API from Pusher — 3 operation(s) for channels.
+- [Pusher Events API](https://apis.io/apis/pusher/pusher-events-api/) — The Events API from Pusher — 2 operation(s) for events.
+- [Pusher Users API](https://apis.io/apis/pusher/pusher-users-api/) — The Users API from Pusher — 1 operation(s) for users.
 
-## APIs
+### Published properties
 
-### Pusher Channels API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Pub/sub channels over WebSocket (client) and HTTP (server publish). Public, private, and presence channels supported. WebSocket endpoint at ws-{cluster}.pusher.com. Cluster hostnames include eu, us2, us3, ap1, ap2, ap3, etc.
+#### AsyncAPI (1)
 
-- **Human URL:** [https://pusher.com/docs/channels](https://pusher.com/docs/channels)
-- **Base URL:** `https://api-{cluster}.pusher.com/apps/{app_id}`
+Event-driven and webhook contracts.
 
-#### Tags
+- [Pusher Channels WebSocket Protocol](https://apis.io/asyncapis/pusher/pusher-asyncapi/)
 
-- Pub/Sub
-- WebSockets
-- HTTP
-- Messaging
+#### Event channels (14)
 
-#### Properties
+Individual events and webhooks the provider emits.
 
-- [Documentation](https://pusher.com/docs/channels)
-- [Pricing](https://pusher.com/channels/pricing)
-- [AsyncAPI](asyncapi/pusher-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [Postman Collection](collections/pusher.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pusher.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [channel/client_event](https://apis.io/channels/pusher/channel-client-event/)
+- [channel/event](https://apis.io/channels/pusher/channel-event/)
+- [pusher/connection_established](https://apis.io/channels/pusher/pusher-connection-established/)
+- [pusher/error](https://apis.io/channels/pusher/pusher-error/)
+- [pusher_internal/member_added](https://apis.io/channels/pusher/pusher-internal-member-added/)
+- [pusher_internal/member_removed](https://apis.io/channels/pusher/pusher-internal-member-removed/)
+- [pusher_internal/subscription_succeeded](https://apis.io/channels/pusher/pusher-internal-subscription-succeeded/)
+- [pusher/ping](https://apis.io/channels/pusher/pusher-ping/)
+- [pusher/pong](https://apis.io/channels/pusher/pusher-pong/)
+- [pusher/signin](https://apis.io/channels/pusher/pusher-signin/)
+- [pusher/signin_success](https://apis.io/channels/pusher/pusher-signin-success/)
+- [pusher/subscribe](https://apis.io/channels/pusher/pusher-subscribe/)
+- [pusher/subscription_error](https://apis.io/channels/pusher/pusher-subscription-error/)
+- [pusher/unsubscribe](https://apis.io/channels/pusher/pusher-unsubscribe/)
 
-### Pusher Beams API
+#### GraphQL (1)
 
-Server API for sending iOS, Android, and Web push notifications via FCM, APNs, and Web Push.
+GraphQL schemas.
 
-- **Human URL:** [https://pusher.com/docs/beams](https://pusher.com/docs/beams)
-- **Base URL:** `https://{instance_id}.pushnotifications.pusher.com`
+- [Moved to /providers/pusher/](https://apis.io/graphqls/pusher/pusher-graphql/)
 
-#### Tags
+#### Agentic access (1)
 
-- Push Notifications
-- Mobile
-- Web Push
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Properties
+- [Pusher Agentic Access](https://apis.io/agentic-access/pusher/pusher-agentic-access/)
 
-- [Documentation](https://pusher.com/docs/beams)
-- [Pricing](https://pusher.com/beams/pricing)
-- [Postman Collection](collections/pusher.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/pusher.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Collections (4)
 
-## Common Properties
+Postman and Open Collection request collections.
 
-- [LinkedIn](https://www.linkedin.com/company/pusher-app)
-- [Portal](https://pusher.com/)
+- [Pusher Channels HTTP API](https://apis.io/collections/pusher/open-pusher/)
+- [Pusher HTTP Channels API](https://apis.io/collections/pusher/open-pusher-channels-api/)
+- [Pusher HTTP Channels Events API](https://apis.io/collections/pusher/open-pusher-events-api/)
+- [Pusher HTTP Channels Users API](https://apis.io/collections/pusher/open-pusher-users-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Pusher — asyncapi rules](https://apis.io/rules/pusher/pusher-asyncapi-spectral-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Pusher Authentication](https://apis.io/security/pusher/pusher-authentication/)
+- [Pusher Domain Security](https://apis.io/security/pusher/pusher-domain-security/)
+- [Pusher Trust Center](https://apis.io/security/pusher/pusher-trust-center/)
+- [Pusher Vulnerability Disclosure](https://apis.io/security/pusher/pusher-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Pusher Plans Pricing](https://apis.io/plans/pusher/pusher-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Pusher Rate Limits](https://apis.io/rate-limits/pusher/pusher-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Pusher Finops](https://apis.io/finops/pusher/pusher-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.pusher.com/)
 - [Documentation](https://pusher.com/docs)
 - [Pricing](https://pusher.com/channels/pricing)
-- [Git Hub](https://github.com/pusher)
-- [Status Page](https://status.pusher.com/)
-- [Plans](plans/pusher-plans-pricing.yml)
-- [Rate Limits](rate-limits/pusher-rate-limits.yml)
-- [Fin Ops](finops/pusher-finops.yml)
+- [Blog](https://pusher.com/blog)
+- [Status](https://status.pusher.com/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 37.2** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 52.7 |
+| Contract governance | 11.4 |
+| Operational transparency | 28.9 |
+| Developer ergonomics | 33.3 |
+| Access clarity | 26.3 |
+
+**Agent readiness 19.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pusher/](https://apis.io/providers/pusher/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Pusher: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/pusher/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
