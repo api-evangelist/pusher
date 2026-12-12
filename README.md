@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Pusher is a realtime communication platform owned by MessageBird/Bird. Its primary product Channels provides pub/sub messaging over WebSocket and HTTP; Beams provides device push notifications. Authentication uses an app key + secret per Pusher app. Channels and Beams are still actively sold; the older Chatkit product was sunset.
+Pusher empowers developers with real‑time APIs that enable collaboration, communication, and live data experiences in web and mobile applications. Its flagship Channels product offers pub/sub messaging over WebSocket and HTTP, supporting public, private, and presence channels across multiple regions. Beams provides push notifications to iOS, Android, and web browsers via APNs, FCM, and Web Push. The platform is owned by MessageBird and delivers scalable, reliable services trusted by enterprises for dashboards, chat, geotracking, and more.
 
 **Areas:** Real-Time · WebSocket · Pub/Sub · Push Notifications · Messaging
 
@@ -84,11 +84,12 @@ Everything profiled for Pusher is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Pusher Channels WebSocket Protocol](https://apis.io/asyncapis/pusher/pusher-asyncapi/)
+- [Pusher Webhooks](https://apis.io/asyncapis/pusher/pusher-webhooks/)
 
 #### Event channels (14)
 
@@ -109,12 +110,6 @@ Individual events and webhooks the provider emits.
 - [pusher/subscription_error](https://apis.io/channels/pusher/pusher-subscription-error/)
 - [pusher/unsubscribe](https://apis.io/channels/pusher/pusher-unsubscribe/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/pusher/](https://apis.io/graphqls/pusher/pusher-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
@@ -130,11 +125,20 @@ Postman and Open Collection request collections.
 - [Pusher HTTP Channels Events API](https://apis.io/collections/pusher/open-pusher-events-api/)
 - [Pusher HTTP Channels Users API](https://apis.io/collections/pusher/open-pusher-users-api/)
 
-#### Governance rules (1)
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Pusher Channels Api Phrasing Overlay](https://apis.io/overlays/pusher/pusher-channels-api-phrasing-overlay/)
+- [Pusher Events Api Phrasing Overlay](https://apis.io/overlays/pusher/pusher-events-api-phrasing-overlay/)
+- [Pusher Users Api Phrasing Overlay](https://apis.io/overlays/pusher/pusher-users-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Pusher — asyncapi rules](https://apis.io/rules/pusher/pusher-asyncapi-spectral-rules/)
+- [Pusher API Rules](https://apis.io/rules/pusher/pusher-rules/)
 
 #### Security (4)
 
@@ -169,24 +173,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.pusher.com/)
 - [Documentation](https://pusher.com/docs)
+- [Getting started](https://pusher.com/docs/channels/getting_started/javascript/?ref=docs-index)
 - [Pricing](https://pusher.com/channels/pricing)
 - [Blog](https://pusher.com/blog)
+- [Security](https://pusher.com/security/)
+- [Compliance](https://pusher.com/security/)
+- [Terms of service](https://pusher.com/legal/terms-of-service)
 - [Status](https://status.pusher.com/)
 
 ## API Evangelist rating
 
-**Kin Score 37.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 52.7 |
+| Contract quality | 54.3 |
 | Contract governance | 11.4 |
-| Operational transparency | 28.9 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 33.3 |
-| Access clarity | 26.3 |
+| Access clarity | 25.5 |
 
-**Agent readiness 19.0** — agent-aware
+**Agent readiness 25.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -196,10 +204,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -209,6 +217,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
